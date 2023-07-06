@@ -1,7 +1,3 @@
-# Tech.LGBT General Information
-
-**Due to increased bot signup, manual approval is required. Please write some applicable request text on signup with why you want to join. Submissions that fail to do so will be denied.**
-
 This Mastodon instance is for tech workers, academics, students, and others interested in tech who are LGBTQIA+ or Allies.
 
 ## Attributions
